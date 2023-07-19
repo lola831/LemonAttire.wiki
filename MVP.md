@@ -1,26 +1,29 @@
 # MY SHOP FEATURES LIST
 
-## 1. CUSTOMERS
-* Customers can sign up, log in and log out. You can also sign in as a demo user.
-* Customers can't use certain features unless they are logged in (for example: creating reviews, adding products to their favorites or cart, and checking out).
-* If a logged out customer tried to access a feature that requires them to be logged in, they will be asked to create an account or log in.
+## 1. USERS
+* Users can sign up, log in and log out. You can also sign in as a demo user.
+* Users can't use certain features without logging in (like creating reviews, adding products to their favorites, styles or cart).
+* If a logged out user tries to access a feature that requires them to be logged in, they will be asked to create an account or log in.
 
-## 2. PRODUCTS
-* Both logged in and logged out customers can view all of the store's products.
-* Only the owner of the store can add, edit, or delete products and they must be logged in as the owner.
+## 2. ORDERS
+* Logged in users can CREATE an order by adding products to their cart.
+* Logged in users can VIEW their order in their cart.
+* Logged in users can EDIT their order by changing the quantity of the product in their cart.
+* Logged in users DELETE their order by emptying out their cart.
 
-## 3. ORDERS/CART
-* To add a product to your cart the customer must be logged in.
-* To view, edit and delete products from your cart, the customer must be logged in.
+## 3. STYLES
+* Logged in users can CREATE a new style from their styles page.
+* Logged in users can VIEW all of their styles from their styles page.
+* Logged in users can EDIT a style by adding or deleting products, or changing the style name.
+* Logged in users can DELETE their style by clicking the delete button associated with that style and it will remove the style from the style page.
 
 ## 4. FAVORITES
-* Customers can only favorite products if they are logged in.
-* Customers can only un-favorite products if they are logged in.
-* Customers can only view their favorites if they are logged in.
+* Logged in users can CREATE a favorite by clicking the heart icon on the product image.
+* Logged in users can DELETE a favorite by clicking the remove button from their favorites page (or clicking the heart icon again)
+* Logged in users can VIEW all of their favorites on their favorites page.
 
 ## 5. REVIEWS
-* Both logged in and logged out customers can view a product's reviews.
-* Customers must be logged in and must have already purchased the product in order to leave a review.
-* Customers must be logged in to delete their reviews.
-* Only the customer that left the review can delete the review.
+* Both logged in and logged out users can VIEW a product's reviews from the product details page.
+* Logged in users can CREATE a review (only if they've purchased the product) by clicking the add review button on the product details page.
+* Logged in users can DELETE their review by clicking the delete button on the product details page.
 
