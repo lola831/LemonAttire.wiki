@@ -211,4 +211,56 @@ user's information.
     }
     ```
 
+# Orders
+
+## Create an Order
+
+Creates and returns a new order.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /api/user/:userId/orders
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "status": "paid",
+      "totalPrice": 12.99,
+      "userId": 1
+    }
+    ```
+
+*Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body: 
+
+    ```json
+    {
+      "status": "paid",
+      "totalPrice": 12.99,
+      "user": {
+                "id": 1,
+                "firstName": "Ashley",
+                "lastName": "Smith",
+                "email": "demo@aa.io",
+                "phoneNumber": "1234567890"
+               }
+      "orderItems": [
+                      "id": 1,
+                      "quantity": 1,
+                      "price": 12.99
+                      "orderId": 1,
+                      "productId: 2
+                    ]
+       "createdAt": "2021-11-19 20:39:38"
+       "updatedAt": "2021-11-19 20:39:38"
+    }
+    ```
+
+  
 
