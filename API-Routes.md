@@ -46,7 +46,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/session
+  * URL: /api/user/:userId
   * Body: none
 
 * Successful Response
@@ -62,7 +62,7 @@ Returns the information about the current user that is logged in.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "phoneNumber": "1234567890"
       }
     }
 
@@ -76,7 +76,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/session
+  * URL: /api/auth/login
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -101,7 +101,7 @@ information.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "phoneNumber": "1234567890"
       }
     }
     ```
@@ -130,7 +130,7 @@ information.
       "message": "Validation error",
       "statusCode": 400,
       "errors": {
-        "credential": "Email or username is required",
+        "email": "Email is required",
         "password": "Password is required"
       }
     }
@@ -144,17 +144,18 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /api/users
+  * URL: /api/auth/signup
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
+      "id": 1,
       "firstName": "John",
       "lastName": "Smith",
       "email": "john.smith@gmail.com",
-      "username": "JohnSmith",
+      "phoneNumber": "1234567890",
       "password": "secret password"
     }
     ```
@@ -171,8 +172,7 @@ user's information.
       "firstName": "John",
       "lastName": "Smith",
       "email": "john.smith@gmail.com",
-      "username": "JohnSmith",
-      "token": ""
+      "phoneNumber": "1234567890"
     }
     ```
 
@@ -192,22 +192,6 @@ user's information.
     }
     ```
 
-* Error response: User already exists with the specified username
-  * Status Code: 403
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "message": "User already exists",
-      "statusCode": 403,
-      "errors": {
-        "username": "User with that username already exists"
-      }
-    }
-    ```
-
 * Error response: Body validation errors
   * Status Code: 400
   * Headers:
@@ -220,9 +204,9 @@ user's information.
       "statusCode": 400,
       "errors": {
         "email": "Invalid email",
-        "username": "Username is required",
         "firstName": "First Name is required",
-        "lastName": "Last Name is required"
+        "lastName": "Last Name is required",
+        "phoneNumber": "Phone number is required"
       }
     }
     ```
