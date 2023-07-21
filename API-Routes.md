@@ -256,7 +256,7 @@ Creates and returns a new order.
                       "price": 12.99
                       "orderId": 1,
                       "productId: 2
-                    ]
+                     ]
        "createdAt": "2021-11-19 20:39:38"
        "updatedAt": "2021-11-19 20:39:38"
     }
