@@ -1,1 +1,1 @@
-Welcome to the my-shop wiki!
+Welcome to the Lemon Attire wiki!
