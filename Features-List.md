@@ -1,4 +1,4 @@
-# MY SHOP FEATURES LIST
+# LEMON ATTIRE FEATURES LIST
 
 ## 1. USERS
 * Users can sign up, log in and log out. You can also sign in as a demo user.
