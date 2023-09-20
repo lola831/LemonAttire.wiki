@@ -236,20 +236,19 @@ Logs out the current user.
       }
     }
     ```
-Favorite Routes
-Get User Favorites
+## Favorite Routes
+
+### Get User Favorites
+
 Retrieve all favorites of the authenticated user.
 
-Endpoint: /favorites/current
-Method: GET
-Authentication Required: Yes
-Response:
-Success:
-Status Code: 200 OK
-Body:
-json
-Copy code
-{
+-   **Endpoint:** `/favorites/current`
+-   **Method:** `GET`
+-   **Authentication Required:** Yes
+-   **Response:**
+
+
+`{
   "favorites": [
     {
       "id": 1,
@@ -265,44 +264,41 @@ Copy code
     },
     ...
   ]
-}
-Error (Unauthorized):
-Status Code: 401 Unauthorized
-Body:
-json
-Copy code
-{
-  "error": "Unauthorized"
-}
-Delete a Favorite
+}` 
+
+-   **Success Status Code:** 200 OK
+-   **Error (Unauthorized) Status Code:** 401 Unauthorized
+
+### Delete a Favorite
+
 Delete a favorite by its ID.
 
-Endpoint: /favorites/<favorite_id>
-Method: DELETE
-Authentication Required: Yes
-Parameters:
-favorite_id (integer) - ID of the favorite to delete
-Response:
-Success:
-Status Code: 200 OK
-Body:
-json
-Copy code
-{
+-   **Endpoint:** `/favorites/<favorite_id>`
+-   **Method:** `DELETE`
+-   **Authentication Required:** Yes
+-   **Parameters:**
+    -   `favorite_id` (integer) - ID of the favorite to delete
+-   **Response:**
+
+
+`{
   "message": "Your favorite has been deleted."
-}
-Error (Favorite Not Found or Unauthorized):
-Status Code: 404 Not Found (Favorite Not Found)
-Status Code: 400 Bad Request (Unauthorized)
-Body:
-json
-Copy code
-{
+}` 
+
+-   **Success Status Code:** 200 OK
+-   **Error (Favorite Not Found) Status Code:** 404 Not Found
+
+
+`{
   "error": "Favorite not found"
-}
-{
+}` 
+
+-   **Error (Unauthorized) Status Code:** 400 Bad Request
+
+
+`{
   "error": "You are not authorized to delete this fav"
-}
+}`
 
 ## Order Item Routes
 
