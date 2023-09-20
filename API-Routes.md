@@ -272,12 +272,12 @@ Get and returns all of the current user's favorite items.
   * Headers:
     * Content-Type: application/json
   * Body: 
-```json
- {
-  “Message”: “User could not be found”,
-  “statusCode”: 404
+
+    ```json
+    {
+      "error": "User could not be found"
  }
-```
+  ```
 
 ### Remove from Favorites
 Removes an item from the user’s list of favorite restaurants
