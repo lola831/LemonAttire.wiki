@@ -1,7 +1,7 @@
 
 # API Documentation.
 
-## USER AUTHENTICATION/AUTHORIZATION
+## User Authentication/Authorization
 
 ### All endpoints that require authentication
 
