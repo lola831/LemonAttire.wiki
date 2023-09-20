@@ -236,78 +236,73 @@ Logs out the current user.
       }
     }
     ```
-## Favorites
+Favorite Routes
+Get User Favorites
+Retrieve all favorites of the authenticated user.
 
-### Get User's Favorites
-
-Get and returns all of the current user's favorite items.
-
-* Require Authentication: false
-* Request
-  * Method: GET
-  * URL: /api/favorites/current
-  * Headers:
-    * Content-Type: application/json
-  * Body: None
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "favorites": [
-      {
-	      "id": 2,
-	      "image": "url"
-	      "product_id": 85,
-	      "product_type_id": 23,
-	      "user_id": 1
-      ]
-    }
-    ```
-* Error Response: An existing user with the provided “User ID” was not found
-  * Status Code: 404
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-
-    ```json
-    {
-      "error": "User could not be found"
- }
-  ```
-
-### Remove from Favorites
-Removes an item from the user’s list of favorite restaurants
-* Require Authentication: True
-* Request
-  * Method: DELETE
-  * URL: /api/favorites/favorite_id
-  * Body: none
-* Successful Response
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-```json
+Endpoint: /favorites/current
+Method: GET
+Authentication Required: Yes
+Response:
+Success:
+Status Code: 200 OK
+Body:
+json
+Copy code
 {
-  “Message”: “Your favorite has been deleted”,
-  “statusCode”: 200
+  "favorites": [
+    {
+      "id": 1,
+      "product_id": 123,
+      "product_type_id": 456,
+      ...
+    },
+    {
+      "id": 2,
+      "product_id": 789,
+      "product_type_id": 1011,
+      ...
+    },
+    ...
+  ]
 }
-```
-* Error Response: favorite id not found
-  * Status Code: 404
-  * Headers:
-    * Content-Type: application/json
-  * Body: 
-```json
+Error (Unauthorized):
+Status Code: 401 Unauthorized
+Body:
+json
+Copy code
 {
-  “Error”: "favorite not found”
+  "error": "Unauthorized"
 }
-```
+Delete a Favorite
+Delete a favorite by its ID.
 
+Endpoint: /favorites/<favorite_id>
+Method: DELETE
+Authentication Required: Yes
+Parameters:
+favorite_id (integer) - ID of the favorite to delete
+Response:
+Success:
+Status Code: 200 OK
+Body:
+json
+Copy code
+{
+  "message": "Your favorite has been deleted."
+}
+Error (Favorite Not Found or Unauthorized):
+Status Code: 404 Not Found (Favorite Not Found)
+Status Code: 400 Bad Request (Unauthorized)
+Body:
+json
+Copy code
+{
+  "error": "Favorite not found"
+}
+{
+  "error": "You are not authorized to delete this fav"
+}
 
 ## Order Item Routes
 
