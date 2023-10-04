@@ -28,3 +28,7 @@
 ## 7. EMAIL CONFIRMATION
 * Send users a confirmation email with a unique confirmation number after they complete their purchase using EmailJS.
 
+## 8. IMAGE AND VIDEO STORAGE
+* Utilize AWS S3 to store and manage high-resolution images and videos associated with the products on Lemon Attire, ensuring a seamless viewing experience for users.
+
+
