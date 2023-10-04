@@ -22,8 +22,9 @@
 * Logged in users can DELETE a favorite by clicking the remove button from their favorites page (or clicking the heart icon again)
 * Logged in users can VIEW all of their favorites on their favorites page.
 
-## 5. REVIEWS
-* Both logged in and logged out users can VIEW a product's reviews from the product details page.
-* Logged in users can CREATE a review (only if they've purchased the product) by clicking the add review button on the product details page.
-* Logged in users can DELETE their review by clicking the delete button on the product details page.
+## 6. AUTOFILL ADDRESS
+* Utilize Mapbox to provide an autofill feature for user shipping addresses during the checkout process.
+
+## 7. EMAIL CONFIRMATION
+* Send users a confirmation email with a unique confirmation number after they complete their purchase using EmailJS.
 
