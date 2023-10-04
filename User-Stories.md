@@ -15,4 +15,6 @@
     -   View detailed product information, including images, prices, sizes, and colors.
     -   Easily add items to my cart and proceed to checkout.
     -   Be guided through a smooth and secure checkout process.
+    -   I want the option to autofill my shipping address using Mapbox to save time during the checkout process.
     -   Receive email confirmations and updates about my order status.
+
